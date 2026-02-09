@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly Payments | Enterprise Payment Solutions - Secure, Fast & Reliable</title>
+    <meta name="description" content="Stackly Payments provides enterprise-grade payment processing with 99.99% uptime, military-grade security, and seamless integration across 150+ countries. Trusted by 10,000+ businesses.">
+    <meta name="keywords" content="payment processing, enterprise payments, secure transactions, payment gateway, fintech">
+    <meta name="author" content="Stackly Payments">
+    <meta property="og:title" content="Stackly Payments | Enterprise Payment Solutions">
+    <meta property="og:description" content="Enterprise-grade payment processing with military-grade security">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💰</text></svg>">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" role="status" aria-label="Loading website">
+        <div class="preloader-content">
+            <div class="logo-animation">
+                <div class="logo-particle" aria-hidden="true"></div>
+                <div class="logo-particle" aria-hidden="true"></div>
+                <div class="logo-particle" aria-hidden="true"></div>
+                <div class="logo-particle" aria-hidden="true"></div>
+            </div>
+            <h2>Initializing Stackly Payments</h2>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <a href="#" class="logo" id="logo" aria-label="Stackly Payments Home">
+                <div class="logo-icon">
+                    <i class="fas fa-crown" aria-hidden="true"></i>
+                </div>
+                <span>STACKLY<span class="logo-accent">PAY</span></span>
+            </a>
+            <div class="nav-links" role="menubar">
+                <a href="#home" class="nav-link active" role="menuitem" aria-current="page">
+                    <i class="fas fa-home" aria-hidden="true"></i> Home
+                </a>
+                <a href="#features" class="nav-link" role="menuitem">
+                    <i class="fas fa-star" aria-hidden="true"></i> Features
+                </a>
+                <a href="#pricing" class="nav-link" role="menuitem">
+                    <i class="fas fa-tag" aria-hidden="true"></i> Pricing
+                </a>
+                <a href="#about" class="nav-link" role="menuitem">
+                    <i class="fas fa-info-circle" aria-hidden="true"></i> About
+                </a>
+                <a href="#contact" class="nav-link" role="menuitem">
+                    <i class="fas fa-envelope" aria-hidden="true"></i> Contact
+                </a>
+            </div>
+            <div class="nav-buttons">
+                <button class="btn btn-ghost" id="signInBtn" aria-label="Sign in to your account">
+                    <i class="fas fa-sign-in-alt" aria-hidden="true"></i> Sign In
+                </button>
+                <button class="btn btn-primary" id="getStartedBtn" aria-label="Get started with Stackly Payments">
+                    <i class="fas fa-rocket" aria-hidden="true"></i> Get Started
+                </button>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Open mobile menu" aria-expanded="false">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" role="region" aria-label="Hero section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="badge animate__animated animate__fadeIn" role="note">
+                    <i class="fas fa-medal" aria-hidden="true"></i> Enterprise-Grade Security
+                </div>
+                <h1 class="hero-title animate__animated animate__fadeInUp">
+                    Revolutionizing <span class="gradient-text">Global Payments</span> for Modern Businesses
+                </h1>
+                <p class="hero-subtitle animate__animated animate__fadeInUp animate__delay-1s">
+                    Stackly Payments provides cutting-edge financial infrastructure with 99.99% uptime, 
+                    military-grade encryption, and seamless integration across 150+ countries.
+                </p>
+                <div class="hero-buttons animate__animated animate__fadeInUp animate__delay-2s">
+                    <button class="btn btn-primary btn-large" id="learnMoreBtn" aria-label="Learn more about our solutions">
+                        <i class="fas fa-book-open" aria-hidden="true"></i> Explore Solutions
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat animate__animated animate__fadeInLeft">
+                        <h3 id="clientCount">10,000+</h3>
+                        <p>Enterprise Clients</p>
+                    </div>
+                    <div class="stat animate__animated animate__fadeInLeft animate__delay-1s">
+                        <h3 id="revenueProcessed">$50B+</h3>
+                        <p>Processed Annually</p>
+                    </div>
+                    <div class="stat animate__animated animate__fadeInLeft animate__delay-2s">
+                        <h3 id="countryCount">150+</h3>
+                        <p>Countries Supported</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image animate__animated animate__fadeInRight">
+                <div class="dashboard-preview" role="img" aria-label="Dashboard preview showing revenue growth and recent transactions">
+                    <div class="dashboard-header">
+                        <div class="dashboard-controls">
+                            <div class="control-dot" aria-hidden="true"></div>
+                            <div class="control-dot" aria-hidden="true"></div>
+                            <div class="control-dot" aria-hidden="true"></div>
+                        </div>
+                        <div class="dashboard-title">Stackly Dashboard</div>
+                    </div>
+                    <div class="dashboard-content">
+                        <div class="metric-card">
+                            <i class="fas fa-chart-line" aria-hidden="true"></i>
+                            <h4>Revenue Growth</h4>
+                            <h2 id="revenueGrowth">+42%</h2>
+                            <p>Last Quarter</p>
+                        </div>
+                        <div class="metric-card">
+                            <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                            <h4>Fraud Prevention</h4>
+                            <h2 id="fraudPrevention">99.8%</h2>
+                            <p>Success Rate</p>
+                        </div>
+                        <div class="transaction-list">
+                            <h4>Recent Transactions</h4>
+                            <div class="transaction">
+                                <div class="transaction-info">
+                                    <i class="fas fa-building" aria-hidden="true"></i>
+                                    <div>
+                                        <h5>Amazon Inc</h5>
+                                        <p>Payment Received</p>
+                                    </div>
+                                </div>
+                                <span class="amount">+$12,450</span>
+                            </div>
+                            <div class="transaction">
+                                <div class="transaction-info">
+                                    <i class="fas fa-store" aria-hidden="true"></i>
+                                    <div>
+                                        <h5>Starbucks</h5>
+                                        <p>Merchant Payment</p>
+                                    </div>
+                                </div>
+                                <span class="amount">-$850</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features" role="region" aria-label="Features section">
+        <div class="container">
+            <div class="section-header">
+                <div class="badge">Why Stackly?</div>
+                <h2 class="section-title">Enterprise-Grade Features for <span class="gradient-text">Scale & Security</span></h2>
+                <p class="section-subtitle">Built for performance, trusted by Fortune 500 companies</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card animate__animated" role="article">
+                    <div class="feature-icon">
+                        <i class="fas fa-lock" aria-hidden="true"></i>
+                    </div>
+                    <h3>Military-Grade Security</h3>
+                    <p>256-bit encryption, PCI DSS Level 1 compliance, and real-time fraud detection powered by AI.</p>
+                    <div class="feature-badge">Most Secure</div>
+                </div>
+                <div class="feature-card animate__animated" role="article">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe" aria-hidden="true"></i>
+                    </div>
+                    <h3>Global Infrastructure</h3>
+                    <p>Process payments in 150+ countries with 100+ local currencies and regional payment methods.</p>
+                    <div class="feature-badge">Global Reach</div>
+                </div>
+                <div class="feature-card animate__animated" role="article">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt" aria-hidden="true"></i>
+                    </div>
+                    <h3>Lightning Fast</h3>
+                    <p>Average processing time of 0.8 seconds with 99.99% uptime SLA guaranteed.</p>
+                    <div class="feature-badge">High Performance</div>
+                </div>
+                <div class="feature-card animate__animated" role="article">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-pie" aria-hidden="true"></i>
+                    </div>
+                    <h3>Advanced Analytics</h3>
+                    <p>Real-time insights, predictive analytics, and customizable dashboards for data-driven decisions.</p>
+                    <div class="feature-badge">Insightful</div>
+                </div>
+                <div class="feature-card animate__animated" role="article">
+                    <div class="feature-icon">
+                        <i class="fas fa-code" aria-hidden="true"></i>
+                    </div>
+                    <h3>Developer First</h3>
+                    <p>Comprehensive API documentation, SDKs in 15+ languages, and dedicated developer support.</p>
+                    <div class="feature-badge">Easy Integration</div>
+                </div>
+                <div class="feature-card animate__animated" role="article">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset" aria-hidden="true"></i>
+                    </div>
+                    <h3>24/7 Priority Support</h3>
+                    <p>Dedicated account managers, 15-minute response time SLA, and multi-channel support.</p>
+                    <div class="feature-badge">Premium Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing" role="region" aria-label="Pricing plans">
+        <div class="container">
+            <div class="section-header">
+                <div class="badge">Flexible Plans</div>
+                <h2 class="section-title">Choose Your <span class="gradient-text">Perfect Plan</span></h2>
+                <p class="section-subtitle">Scalable pricing for businesses of all sizes</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">49</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p>Perfect for small businesses</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Up to $50K monthly volume</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Standard security</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Email support</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Basic analytics</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> 50 countries</li>
+                    </ul>
+                    <button class="btn btn-outline btn-block" id="starterBtn">
+                        Choose Starter
+                    </button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Professional</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">199</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p>For growing businesses</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Up to $500K monthly volume</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Advanced security</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Priority support</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Advanced analytics</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> 100+ countries</li>
+                    </ul>
+                    <button class="btn btn-primary btn-block" id="professionalBtn">
+                        Choose Professional
+                    </button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <div class="price">
+                            <span class="currency">Custom</span>
+                        </div>
+                        <p>For large organizations</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Unlimited volume</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Military-grade security</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> 24/7 dedicated support</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Custom analytics</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> 150+ countries</li>
+                    </ul>
+                    <button class="btn btn-outline btn-block" id="enterpriseBtn">
+                        Contact Sales
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about" role="region" aria-label="About us">
+        <div class="container">
+            <div class="section-header">
+                <div class="badge">Our Story</div>
+                <h2 class="section-title">Powering the Future of <span class="gradient-text">Digital Payments</span></h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Founded in 2015, Stackly Payments has been at the forefront of payment innovation.</h3>
+                    <p>We started with a simple mission: to make secure, reliable payment processing accessible to businesses of all sizes. Today, we serve over 10,000 clients across 150 countries, processing billions in transactions annually.</p>
+                    <p>Our team of 200+ experts combines decades of financial technology experience with cutting-edge innovation to deliver the most reliable payment infrastructure in the industry.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>200+</h3>
+                            <p>Team Members</p>
+                        </div>
+                        <div class="stat">
+                            <h3>ISO 27001</h3>
+                            <p>Certified</p>
+                        </div>
+                        <div class="stat">
+                            <h3>99.99%</h3>
+                            <p>Uptime</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="office-preview" role="img" aria-label="Modern office workspace">
+                        <div class="office-element" style="background-color: #0A174E;"></div>
+                        <div class="office-element" style="background-color: #F5D042;"></div>
+                        <div class="office-element" style="background-color: #B80C09;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact" role="region" aria-label="Contact us">
+        <div class="container">
+            <div class="section-header">
+                <div class="badge">Get In Touch</div>
+                <h2 class="section-title">Let's Build Something <span class="gradient-text">Amazing</span> Together</h2>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Chinna Thirupathi, Salem, Tamil Nadu</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone" aria-hidden="true"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>enterprise@stacklypay.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock" aria-hidden="true"></i>
+                        <div>
+                            <h4>Business Hours</h4>
+                            <p>Monday - Friday: 9:00 AM - 6:00 PM IST</p>
+                            <p>24/7 Support Available</p>
+                        </div>
+                    </div>
+                </div>
+                <form id="contactForm" class="contact-form" aria-label="Contact form">
+                    <h3>Send us a Message</h3>
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required aria-required="true" placeholder="Enter your name">
+                        <div class="error-message" id="nameError"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required aria-required="true" placeholder="Enter your email">
+                        <div class="error-message" id="emailError"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="company">Company Name</label>
+                        <input type="text" id="company" name="company" placeholder="Enter your company name">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" required aria-required="true" placeholder="How can we help you?" rows="4"></textarea>
+                        <div class="error-message" id="messageError"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+                        <span class="btn-text">Send Message</span>
+                        <span class="btn-loader" style="display: none;">
+                            <i class="fas fa-spinner fa-spin" aria-hidden="true"></i> Sending...
+                        </span>
+                    </button>
+                    <div class="form-success" id="formSuccess" style="display: none;">
+                        <i class="fas fa-check-circle" aria-hidden="true"></i> Message sent successfully!
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" role="region" aria-label="Call to action">
+        <div class="container">
+            <div class="cta-content animate__animated animate__fadeInUp">
+                <h2>Ready to Transform Your Payment Infrastructure?</h2>
+                <p>Join 10,000+ enterprises using Stackly for secure, scalable payment solutions.</p>
+                <button class="btn btn-primary btn-large" id="scheduleDemoBtn">
+                    <i class="fas fa-calendar-check" aria-hidden="true"></i> Schedule a Demo
+                </button>
+                <button class="btn btn-ghost btn-large" id="contactSalesBtn">
+                    <i class="fas fa-phone" aria-hidden="true"></i> Contact Sales
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo" id="footerLogo" aria-label="Stackly Payments Home">
+                        <div class="logo-icon">
+                            <i class="fas fa-crown" aria-hidden="true"></i>
+                        </div>
+                        <span>STACKLY<span class="logo-accent">PAY</span></span>
+                    </a>
+                    <p>Enterprise-grade payment infrastructure for global businesses. Secure, scalable, and reliable.</p>
+                    <div class="social-links" role="list" aria-label="Social media links">
+                        <a href="#" class="social-link" id="twitterLink" aria-label="Twitter (coming soon)">
+                            <i class="fab fa-twitter" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" class="social-link" id="linkedinLink" aria-label="LinkedIn (coming soon)">
+                            <i class="fab fa-linkedin" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" class="social-link" id="githubLink" aria-label="GitHub (coming soon)">
+                            <i class="fab fa-github" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" class="social-link" id="youtubeLink" aria-label="YouTube (coming soon)">
+                            <i class="fab fa-youtube" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Product</h3>
+                    <a href="#features">Features</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#" id="apiLink">API Documentation</a>
+                    <a href="#" id="integrationsLink">Integrations</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Company</h3>
+                    <a href="#about">About Us</a>
+                    <a href="#" id="careersLink">Careers</a>
+                    <a href="#" id="blogLink">Blog</a>
+                    <a href="#" id="pressLink">Press</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <a href="#" id="helpLink">Help Center</a>
+                    <a href="#contact">Contact Us</a>
+                    <a href="#" id="statusLink">System Status</a>
+                    <a href="#" id="securityLink">Security</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Legal</h3>
+                    <a href="#" id="privacyLink">Privacy Policy</a>
+                    <a href="#" id="termsLink">Terms of Service</a>
+                    <a href="#" id="cookiesLink">Cookie Policy</a>
+                    <a href="#" id="gdprLink">GDPR</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Stackly Payments. All rights reserved. | Chinna Thirupathi, Salem</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="loginModal" class="modal" role="dialog" aria-label="Login modal" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">
+                <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+            <h2>Sign In to Stackly</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Email Address</label>
+                    <input type="email" id="loginEmail" required placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" required placeholder="Enter your password">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+            </form>
+            <p class="modal-footer">Don't have an account? <a href="#" id="signupLink">Sign up</a></p>
+        </div>
+    </div>
+
+    <div id="signupModal" class="modal" role="dialog" aria-label="Sign up modal" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">
+                <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+            <h2>Create Account</h2>
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="signupName">Full Name</label>
+                    <input type="text" id="signupName" required placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label for="signupEmail">Email Address</label>
+                    <input type="email" id="signupEmail" required placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="signupPassword">Password</label>
+                    <input type="password" id="signupPassword" required placeholder="Create a password">
+                </div>
+                <div class="form-group">
+                    <label for="signupCompany">Company Name</label>
+                    <input type="text" id="signupCompany" placeholder="Enter company name (optional)">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating Elements -->
+    <div class="floating-element element-1" aria-hidden="true"></div>
+    <div class="floating-element element-2" aria-hidden="true"></div>
+    <div class="floating-element element-3" aria-hidden="true"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
